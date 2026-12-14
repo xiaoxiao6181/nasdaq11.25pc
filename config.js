@@ -6,6 +6,6 @@
     assetOrigin: local ? '' : 'https://api.nq633.shop',
     siteKind: 'pc',
     pcSiteUrl: 'https://nasdaqp-z9uic.ondigitalocean.app',
-    mobileSiteUrl: 'https://nasdaqm-yrwrm.ondigitalocean.app',
+    mobileSiteUrl: 'https://nasdaqh-yrwrm.ondigitalocean.app',
   }
 })()
